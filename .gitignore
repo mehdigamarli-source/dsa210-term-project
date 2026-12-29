@@ -1,3 +1,7 @@
+# Raw personal exports and message-level logs never leave my computer
+data/raw/
+data/interim/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
