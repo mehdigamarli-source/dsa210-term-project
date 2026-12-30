@@ -1,0 +1,10 @@
+hypothesis,test,statistic,p,decision
+H1a Bedtime differs between periods,Kruskal-Wallis,H = 31.63,< 0.001,reject H0
+H1b Bedtime later in exam than normal weeks,Mann-Whitney U (one-sided),U = 798,0.31,fail to reject H0
+"H2 Messages sent differ, exam vs normal",Mann-Whitney U,U = 1019,0.011,reject H0
+H2 (weekdays only),Mann-Whitney U,U = 494,0.016,reject H0
+H2 Messages sent differ between periods,Kruskal-Wallis,H = 9.90,0.0071,reject H0
+H3 Late nights (after 02:00) depend on period,Chi-square independence,"chi2 = 24.69, df = 2",< 0.001,reject H0
+H4a Steps differ between periods,Kruskal-Wallis,H = 27.30,< 0.001,reject H0
+"H4b Steps differ, exam vs normal",Mann-Whitney U,U = 570,0.1,fail to reject H0
+"H5 More messages, later bedtime",Spearman correlation,rho = 0.37,< 0.001,reject H0
