@@ -179,3 +179,6 @@ jupyter notebook notebooks/
 The notebooks run directly from `data/processed/daily.csv`, which is included.
 
 </details>
+
+
+AI tool was used to assist with the code of this project and its optimization.
